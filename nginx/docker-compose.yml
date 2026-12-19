@@ -1,6 +1,6 @@
 services:
   certbot:
-    image: certbot/dns-cloudflare:v5.11.0
+    image: certbot/dns-cloudflare:v5.12.0
     command: renew
     volumes:
       - ./letsencrypt:/etc/letsencrypt
